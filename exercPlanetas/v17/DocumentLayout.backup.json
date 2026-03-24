@@ -1,0 +1,148 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\2224128\\OneDrive - Escola Digital\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B87AEF87-5773-4715-B7DE-9B5105258344}|PSI 11\u00BA\\exercPlanetas\\exercPlanetas.csproj|c:\\users\\2224128\\onedrive - escola digital\\psi 11\u00BA\\exercplanetas\\temperaturas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B87AEF87-5773-4715-B7DE-9B5105258344}|PSI 11\u00BA\\exercPlanetas\\exercPlanetas.csproj|solutionrelative:psi 11\u00BA\\exercplanetas\\temperaturas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B87AEF87-5773-4715-B7DE-9B5105258344}|PSI 11\u00BA\\exercPlanetas\\exercPlanetas.csproj|c:\\users\\2224128\\onedrive - escola digital\\psi 11\u00BA\\exercplanetas\\temperaturas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B87AEF87-5773-4715-B7DE-9B5105258344}|PSI 11\u00BA\\exercPlanetas\\exercPlanetas.csproj|solutionrelative:psi 11\u00BA\\exercplanetas\\temperaturas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B87AEF87-5773-4715-B7DE-9B5105258344}|PSI 11\u00BA\\exercPlanetas\\exercPlanetas.csproj|c:\\users\\2224128\\onedrive - escola digital\\psi 11\u00BA\\exercplanetas\\pesoplaneta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B87AEF87-5773-4715-B7DE-9B5105258344}|PSI 11\u00BA\\exercPlanetas\\exercPlanetas.csproj|solutionrelative:psi 11\u00BA\\exercplanetas\\pesoplaneta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B87AEF87-5773-4715-B7DE-9B5105258344}|exercPlanetas.csproj|C:\\Users\\2224128\\OneDrive - Escola Digital\\psi 11\u00BA\\exercplanetas\\pesoplaneta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B87AEF87-5773-4715-B7DE-9B5105258344}|exercPlanetas.csproj|solutionrelative:psi 11\u00BA\\exercplanetas\\pesoplaneta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B87AEF87-5773-4715-B7DE-9B5105258344}|PSI 11\u00BA\\exercPlanetas\\exercPlanetas.csproj|c:\\users\\2224128\\onedrive - escola digital\\psi 11\u00BA\\exercplanetas\\pesoplaneta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B87AEF87-5773-4715-B7DE-9B5105258344}|PSI 11\u00BA\\exercPlanetas\\exercPlanetas.csproj|solutionrelative:psi 11\u00BA\\exercplanetas\\pesoplaneta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B87AEF87-5773-4715-B7DE-9B5105258344}|exercPlanetas.csproj|C:\\Users\\2224128\\OneDrive - Escola Digital\\psi 11\u00BA\\exercplanetas\\pesoplaneta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B87AEF87-5773-4715-B7DE-9B5105258344}|exercPlanetas.csproj|solutionrelative:psi 11\u00BA\\exercplanetas\\pesoplaneta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B87AEF87-5773-4715-B7DE-9B5105258344}|exercPlanetas.csproj|C:\\Users\\2224128\\OneDrive - Escola Digital\\psi 11\u00BA\\exercplanetas\\temperaturas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B87AEF87-5773-4715-B7DE-9B5105258344}|exercPlanetas.csproj|solutionrelative:psi 11\u00BA\\exercplanetas\\temperaturas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B87AEF87-5773-4715-B7DE-9B5105258344}|exercPlanetas.csproj|C:\\Users\\2224128\\OneDrive - Escola Digital\\psi 11\u00BA\\exercplanetas\\temperaturas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B87AEF87-5773-4715-B7DE-9B5105258344}|exercPlanetas.csproj|solutionrelative:psi 11\u00BA\\exercplanetas\\temperaturas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "pesoPlaneta.cs",
+              "DocumentMoniker": "C:\\Users\\2224128\\OneDrive - Escola Digital\\PSI 11\u00BA\\exercPlanetas\\pesoPlaneta.cs",
+              "RelativeDocumentMoniker": "PSI 11\u00BA\\exercPlanetas\\pesoPlaneta.cs",
+              "ToolTip": "C:\\Users\\2224128\\OneDrive - Escola Digital\\PSI 11\u00BA\\exercPlanetas\\pesoPlaneta.cs",
+              "RelativeToolTip": "PSI 11\u00BA\\exercPlanetas\\pesoPlaneta.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T10:07:46.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "pesoPlaneta.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\2224128\\OneDrive - Escola Digital\\PSI 11\u00BA\\exercPlanetas\\pesoPlaneta.cs",
+              "RelativeDocumentMoniker": "PSI 11\u00BA\\exercPlanetas\\pesoPlaneta.cs",
+              "ToolTip": "C:\\Users\\2224128\\OneDrive - Escola Digital\\PSI 11\u00BA\\exercPlanetas\\pesoPlaneta.cs [Design]",
+              "RelativeToolTip": "PSI 11\u00BA\\exercPlanetas\\pesoPlaneta.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T10:07:43.706Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "temperaturAS.cs",
+              "DocumentMoniker": "C:\\Users\\2224128\\OneDrive - Escola Digital\\PSI 11\u00BA\\exercPlanetas\\temperaturAS.cs",
+              "RelativeDocumentMoniker": "PSI 11\u00BA\\exercPlanetas\\temperaturAS.cs",
+              "ToolTip": "C:\\Users\\2224128\\OneDrive - Escola Digital\\PSI 11\u00BA\\exercPlanetas\\temperaturAS.cs",
+              "RelativeToolTip": "PSI 11\u00BA\\exercPlanetas\\temperaturAS.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T16:55:47.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "temperaturAS.cs",
+              "DocumentMoniker": "C:\\Users\\2224128\\OneDrive - Escola Digital\\PSI 11\u00BA\\exercPlanetas\\temperaturAS.cs",
+              "RelativeDocumentMoniker": "PSI 11\u00BA\\exercPlanetas\\temperaturAS.cs",
+              "ToolTip": "C:\\Users\\2224128\\OneDrive - Escola Digital\\PSI 11\u00BA\\exercPlanetas\\temperaturAS.cs",
+              "RelativeToolTip": "PSI 11\u00BA\\exercPlanetas\\temperaturAS.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T10:04:37.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "temperaturAS.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\2224128\\OneDrive - Escola Digital\\PSI 11\u00BA\\exercPlanetas\\temperaturAS.cs",
+              "RelativeDocumentMoniker": "PSI 11\u00BA\\exercPlanetas\\temperaturAS.cs",
+              "ToolTip": "C:\\Users\\2224128\\OneDrive - Escola Digital\\PSI 11\u00BA\\exercPlanetas\\temperaturAS.cs [Design]",
+              "RelativeToolTip": "PSI 11\u00BA\\exercPlanetas\\temperaturAS.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T10:04:35.772Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "temperaturAS.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\2224128\\OneDrive - Escola Digital\\PSI 11\u00BA\\exercPlanetas\\temperaturAS.cs",
+              "RelativeDocumentMoniker": "PSI 11\u00BA\\exercPlanetas\\temperaturAS.cs",
+              "ToolTip": "C:\\Users\\2224128\\OneDrive - Escola Digital\\PSI 11\u00BA\\exercPlanetas\\temperaturAS.cs [Design]",
+              "RelativeToolTip": "PSI 11\u00BA\\exercPlanetas\\temperaturAS.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T16:55:46.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "pesoPlaneta.cs",
+              "DocumentMoniker": "C:\\Users\\2224128\\OneDrive - Escola Digital\\PSI 11\u00BA\\exercPlanetas\\pesoPlaneta.cs",
+              "RelativeDocumentMoniker": "PSI 11\u00BA\\exercPlanetas\\pesoPlaneta.cs",
+              "ToolTip": "C:\\Users\\2224128\\OneDrive - Escola Digital\\PSI 11\u00BA\\exercPlanetas\\pesoPlaneta.cs",
+              "RelativeToolTip": "PSI 11\u00BA\\exercPlanetas\\pesoPlaneta.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAwwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T16:55:41.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "pesoPlaneta.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\2224128\\OneDrive - Escola Digital\\PSI 11\u00BA\\exercPlanetas\\pesoPlaneta.cs",
+              "RelativeDocumentMoniker": "PSI 11\u00BA\\exercPlanetas\\pesoPlaneta.cs",
+              "ToolTip": "C:\\Users\\2224128\\OneDrive - Escola Digital\\PSI 11\u00BA\\exercPlanetas\\pesoPlaneta.cs [Design]",
+              "RelativeToolTip": "PSI 11\u00BA\\exercPlanetas\\pesoPlaneta.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T16:55:40.098Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
