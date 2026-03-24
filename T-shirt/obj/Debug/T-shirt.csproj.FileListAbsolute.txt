@@ -1,0 +1,11 @@
+C:\Users\2224128\OneDrive - Escola Digital\PSI novo\T-shirt\T-shirt\T-shirt\bin\Debug\T-shirt.exe.config
+C:\Users\2224128\OneDrive - Escola Digital\PSI novo\T-shirt\T-shirt\T-shirt\bin\Debug\T-shirt.exe
+C:\Users\2224128\OneDrive - Escola Digital\PSI novo\T-shirt\T-shirt\T-shirt\bin\Debug\T-shirt.pdb
+C:\Users\2224128\OneDrive - Escola Digital\PSI novo\T-shirt\T-shirt\T-shirt\obj\Debug\T-shirt.csproj.AssemblyReference.cache
+C:\Users\2224128\OneDrive - Escola Digital\PSI novo\T-shirt\T-shirt\T-shirt\obj\Debug\T_shirt.Form1.resources
+C:\Users\2224128\OneDrive - Escola Digital\PSI novo\T-shirt\T-shirt\T-shirt\obj\Debug\T_shirt.Properties.Resources.resources
+C:\Users\2224128\OneDrive - Escola Digital\PSI novo\T-shirt\T-shirt\T-shirt\obj\Debug\T-shirt.csproj.GenerateResource.cache
+C:\Users\2224128\OneDrive - Escola Digital\PSI novo\T-shirt\T-shirt\T-shirt\obj\Debug\T-shirt.csproj.CoreCompileInputs.cache
+C:\Users\2224128\OneDrive - Escola Digital\PSI novo\T-shirt\T-shirt\T-shirt\obj\Debug\T-shirt.exe
+C:\Users\2224128\OneDrive - Escola Digital\PSI novo\T-shirt\T-shirt\T-shirt\obj\Debug\T-shirt.pdb
+C:\Users\2224128\OneDrive - Escola Digital\PSI novo\T-shirt\T-shirt\T-shirt\obj\Debug\T-shirt.exe.config
